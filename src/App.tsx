@@ -13,6 +13,7 @@ import AuditLogs from "./pages/AuditLogs";
 import Settings from "./pages/Settings";
 import Services from "./pages/Services";
 import SiteVisitForm from "./components/SiteVisitForm";
+import Broadcast from "./pages/Broadcast";
 
 export default function App() {
   return (
@@ -31,6 +32,7 @@ export default function App() {
               <Route path="/payments" element={<Payments />} />
               <Route path="/audit-logs" element={<AuditLogs />} />
               <Route path="/settings" element={<Settings />} />
+              <Route path="/broadcast" element={<Broadcast />} />
               <Route
                 path="/form"
                 element={<SiteVisitForm serviceId={""} bookingId={""} />}
