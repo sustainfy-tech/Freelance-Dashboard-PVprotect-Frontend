@@ -110,6 +110,7 @@ export async function apiRequest<T>(
       const message = extractMessage(
         parsed,
         `${method} ${url} failed with ${status}`
+        // `Network Error ${status}`
       );
 
       throw new ApiError(message, status, parsed);
