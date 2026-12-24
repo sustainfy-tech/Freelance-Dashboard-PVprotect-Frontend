@@ -4,11 +4,9 @@ import SectionHeader from "../components/SectionHeader";
 import { sendBroadcast, type BroadcastAudience, type BroadcastResult } from "../api/broadcast";
 
 const audiences: { value: BroadcastAudience; label: string }[] = [
-  { value: "clients", label: "All clients" },
-  { value: "technicians", label: "All technicians" },
-  { value: "free_technicians", label: "Free technicians" },
-  { value: "free_clients", label: "Free clients" },
-  { value: "all", label: "All users" },
+  { value: "clients", label: "Clients" },
+  { value: "technicians", label: "Technicians" },
+  { value: "all", label: "All" },
 ];
 
 export default function Broadcast() {

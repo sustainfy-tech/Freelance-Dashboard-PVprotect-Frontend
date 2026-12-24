@@ -16,7 +16,7 @@ async function fetchTechniciansByStatus(
 
   do {
     const res = await apiRequest<TechnicianPage | ApiTechnician[]>(
-      "/api/v1/admin/app-users/all-technicians",
+      "/api/v1/admin/app-users/all",
       { query: { role: "technician", limit: 100, lastKey } }
     );
 
@@ -30,7 +30,7 @@ async function fetchTechniciansByStatus(
 }
 
 export function listTechniciansForAdmin() {
-  return apiRequest<ApiTechnician[]>("/api/v1/admin/app-users/all-clients?role=client");
+  return apiRequest<ApiTechnician[]>("/api/v1/admin/app-users/all?role=client");
 }
 
 export function listAprovedTechnicians() {
@@ -38,7 +38,7 @@ export function listAprovedTechnicians() {
 }
 
 export function listAllTechnicians() {
-  return apiRequest<ApiTechnician[]>("/api/v1/admin/app-users/all-technicians?role=technician");
+  return apiRequest<ApiTechnician[]>("/api/v1/admin/app-users/all?role=technician");
 }
 
 export function listTechnicianRequests() {
